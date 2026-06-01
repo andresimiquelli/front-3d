@@ -1,0 +1,28 @@
+[
+  {
+    "name": "paulista-2075-desktop",
+    "screenshot": "C:\\Projects\\Conquer\\MARTECH\\escolaconquer\\test-web-gl\\artifacts\\paulista-2075-desktop.png",
+    "stats": {
+      "width": 1280,
+      "height": 800,
+      "colorBuckets": 514,
+      "brightPixels": 118710,
+      "nonBlackPixels": 1016101
+    },
+    "labelFound": true,
+    "errors": []
+  },
+  {
+    "name": "paulista-2075-tablet",
+    "screenshot": "C:\\Projects\\Conquer\\MARTECH\\escolaconquer\\test-web-gl\\artifacts\\paulista-2075-tablet.png",
+    "stats": {
+      "width": 900,
+      "height": 700,
+      "colorBuckets": 473,
+      "brightPixels": 60929,
+      "nonBlackPixels": 629136
+    },
+    "labelFound": true,
+    "errors": []
+  }
+]
